@@ -1,4 +1,4 @@
-Copyright (c) <December 2026>, <Smallz> (<https://github.com/smallzdev/Squiggle-Script>),
+Copyright (c) December 2026, Smallz, (https://github.com/smallzdev/Squiggle-Script),
 with Reserved Font Name <ßquiggle Script>.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
